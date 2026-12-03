@@ -1,23 +1,23 @@
 {
-  "average_relevance_score": 30.41,
+  "average_relevance_score": 30.83,
   "by_evidence_level": {
-    "peer-reviewed publication": 492,
-    "trial registration": 136,
-    "trial results": 8
+    "peer-reviewed publication": 511,
+    "trial registration": 142,
+    "trial results": 9
   },
   "by_record_type": {
-    "clinical_trial": 144,
-    "publication": 492
+    "clinical_trial": 151,
+    "publication": 511
   },
   "by_source": {
-    "clinicaltrials": 144,
-    "crossref": 365,
-    "pubmed": 486
+    "clinicaltrials": 151,
+    "crossref": 395,
+    "pubmed": 505
   },
-  "excluded_records": 27,
-  "generated_at": "2026-12-02T09:38:40.307424+00:00",
-  "included_records": 609,
-  "recently_changed_records": 20,
+  "excluded_records": 29,
+  "generated_at": "2026-12-03T13:38:10.628360+00:00",
+  "included_records": 633,
+  "recently_changed_records": 21,
   "schema_version": 1,
-  "total_records": 636
+  "total_records": 662
 }
