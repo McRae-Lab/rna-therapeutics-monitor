@@ -2,14 +2,14 @@
   "schema_version": 1,
   "sources": {
     "clinicaltrials": {
-      "last_retrieved_at": "2026-12-12T04:17:58.357367Z",
-      "last_successful_until": "2026-12-12",
-      "raw_count": 41
+      "last_retrieved_at": "2026-12-14T02:33:03.518629Z",
+      "last_successful_until": "2026-12-14",
+      "raw_count": 31
     },
     "crossref_authors": {
-      "last_retrieved_at": "2026-12-12T04:17:58.357367Z",
-      "last_successful_until": "2026-12-12",
-      "raw_count": 17957
+      "last_retrieved_at": "2026-12-14T02:33:03.518629Z",
+      "last_successful_until": "2026-12-14",
+      "raw_count": 16759
     },
     "preprints": {
       "last_retrieved_at": "2026-11-02T20:55:32.479760Z",
@@ -17,14 +17,14 @@
       "raw_count": 2408
     },
     "pubmed": {
-      "last_retrieved_at": "2026-12-12T04:17:58.357367Z",
-      "last_successful_until": "2026-12-12",
-      "raw_count": 578
+      "last_retrieved_at": "2026-12-14T02:33:03.518629Z",
+      "last_successful_until": "2026-12-14",
+      "raw_count": 590
     },
     "rss": {
-      "last_retrieved_at": "2026-12-12T04:17:58.357367Z",
-      "last_successful_until": "2026-12-12",
-      "raw_count": 36
+      "last_retrieved_at": "2026-12-14T02:33:03.518629Z",
+      "last_successful_until": "2026-12-14",
+      "raw_count": 39
     }
   }
 }
